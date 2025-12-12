@@ -1,0 +1,21 @@
+@model MvcMovie.Models.Movie
+
+<h2>Movie Details</h2>
+
+<div>
+    <strong>Title:</strong> @Model.Title
+</div>
+<div>
+    <strong>Genre:</strong> @Model.Genre
+</div>
+<div>
+    <strong>Release Date:</strong> @Model.ReleaseDate.ToShortDateString()
+</div>
+<div>
+    <strong>Rating:</strong> @Model.Rating
+</div>
+
+<br />
+
+<a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Edit</a>
+<a asp-action="Index" class="btn btn-secondary">Back to List</a>

@@ -1,0 +1,25 @@
+bin/
+obj/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# ASP.NET / .NET stuff
+*.log
+*.vs/
+
+# Resharper / Rider
+_ReSharper*/
+.idea/
+
+# NuGet
+*.nupkg
+packages/
